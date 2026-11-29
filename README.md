@@ -6,8 +6,8 @@
 <a href="https://www.pawang.dev"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/banner-dark.svg" width="800" alt="Pawang.dev membuat website, SEO, dashboard Google Sheets, dan otomasi untuk pemilik usaha yang ingin digitalnya jinak, tanpa istilah ribet." align="top"></a><br>
 <a href="https://www.pawang.dev"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/services-dark.svg" width="800" alt="Lima divisi Pawang: Pawang Web, Pawang Sheet, Pawang SEO, Pawang Otomasi, Pawang Rawat" align="top"></a><br>
 <a href="https://www.pawang.dev"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/mantra-top-dark.svg" width="800" alt="Mantra Pilihan: repo pilihan Pawang.dev" align="top"></a><br>
-<a href="https://github.com/pawang-dev/brand"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/mantra-0-dark.svg" width="800" alt="Repo brand" align="top"></a><br>
-<a href="https://github.com/pawang-dev/pawang-dev"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/mantra-1-dark.svg" width="800" alt="Repo pawang-dev" align="top"></a><br>
+<a href="https://github.com/pawang-dev/pawang-dev"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/mantra-0-dark.svg" width="800" alt="Repo pawang-dev" align="top"></a><br>
+<a href="https://github.com/pawang-dev/brand"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/mantra-1-dark.svg" width="800" alt="Repo brand" align="top"></a><br>
 <a href="https://github.com/pawang-dev/snapgent-web"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/mantra-2-dark.svg" width="800" alt="Repo snapgent-web" align="top"></a><br>
 <a href="https://www.pawang.dev"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/mantra-end-dark.svg" width="800" alt="Pawang.dev" align="top"></a><br>
 <a href="https://www.pawang.dev"><img src="https://raw.githubusercontent.com/pawang-dev/pawang-dev/assets/trace-top-dark.svg" width="800" alt="Detak Server: kontribusi setahun terakhir" align="top"></a><br>
