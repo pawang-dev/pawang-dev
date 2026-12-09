@@ -16,8 +16,8 @@
   "dependencies": {
     "node-webpmux": "^3.2.1",
     "opentype.js": "2.0.0",
-    "playwright-core": "^1.65.1",
-    "sharp": "0.35.5",
+    "playwright-core": "^1.65.2",
+    "sharp": "0.35.6",
     "three": "^0.187.0"
   }
 }
